@@ -1,0 +1,63 @@
+# Visual Studio 2022 user-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# C/C++ compiled objects, executables, and debugging symbols
+*.obj
+*.o
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.dll
+*.pch
+*.ipch
+*.tlog
+*.lastbuildstate
+*.log
+
+# Visual Studio profiler & cache files
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+ipch/
+
+# NuGet / vcpkg packages (if used to install freeglut)
+packages/
+vcpkg_installed/
+*.nuget.props
+*.nuget.targets
+
+# OS generated files
+Thumbs.db
+Desktop.ini
